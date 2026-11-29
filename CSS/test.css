@@ -1,4 +1,4 @@
-.tt {
+.tt { /* Стили внешней колонки страницы */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -7,13 +7,13 @@
   margin: 70px auto 40px;
 }
 
-.tt-text {
+.tt-text { /* Стили блока где виден текст */
   width: 100%;
   height: 132px;
   overflow: hidden;
 }
 
-.tt-inner {
+.tt-inner { /* Стили для текста, который вводит пользователь */
   text-align: left;
   position: relative;
   font: 500 28px/44px "JetBrains Mono", monospace;
@@ -21,9 +21,10 @@
   white-space: pre-wrap;
 }
 
-.ch.ok  { color: #ffffff; }
-.ch.bad { color: #e05252; background: rgba(224, 82, 82, 0.18); border-radius: 3px; }
+.ch.ok  { color: #ffffff; } /* Стиль для правильной кнопки ввода */
+.ch.bad { color: #e05252; background: rgba(224, 82, 82, 0.18); border-radius: 3px; } /* Стиль ля не правильной кнопки ввода */
 
+/* Начало стилей блока с кнопками */
 .tt-bar {
   display: flex;
   flex-wrap: wrap;
@@ -64,7 +65,9 @@
 
 .tt-btn:hover { color: #fff; }
 .tt-btn.is-on { color: #f3f3f3; }
+/* Конец стилей блока с кнопками */
 
+/* Начало стилей блока с отображением кнопок */
 .tt-kb {
   display: flex;
   flex-direction: column;
@@ -86,6 +89,15 @@
   font: 400 13px "JetBrains Mono", monospace;
   text-transform: uppercase;
 }
+/* Конец стилей блока с отображением кнопок */
 
-.key.space { width: 290px; }
-.key.next  { background: rgba(255, 255, 255, 0.75); color: #13141d; }
+.key.space { width: 290px; } /* Стиль для пробела */
+.key.next  { background: rgba(255, 255, 255, 0.75); color: #13141d; } /* Стиль для подсветки клавиши которую нужно нажать следующей */
+
+.tt-title { /* Стиль для заголовка страницы */
+  position: relative;
+  top: -50px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #b7b9c2;
+}

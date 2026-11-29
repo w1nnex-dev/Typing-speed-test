@@ -13,7 +13,7 @@ html {
     height: 100%;
     scrollbar-gutter: stable;
 }
-
+/* Начало стилей тела */
 body::before {
   content: "";
   position: fixed;
@@ -35,7 +35,9 @@ body {
   display: flex;
   flex-direction: column;
 }
+/* Конец стилей тела */
 
+/* Начало стилей хедера */
 .header {
   display: flex;
   justify-content: flex-start;
@@ -112,7 +114,9 @@ body {
   font-weight: 300;
   background-color: rgba(56, 56, 56, 0.534);
 }
+/* Конец стилей хедера*/
 
+/* Начало Стилей футера */
 .footer {
   display: flex;
   flex-direction: column;
@@ -220,3 +224,4 @@ body {
     font-size: 12px;
     color: #929292;
 }
+/* Конец стилей футера */
