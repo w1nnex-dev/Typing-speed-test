@@ -11,8 +11,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../CSS/common.css">
-  <link rel="stylesheet" href="../CSS/test.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/test.css">
 </head>
 <body class="page-home">
   <header class="header header--top">
@@ -32,6 +32,13 @@
 
     <h1 class="tt-title">Клавиатурный тренажёр</h1>
 
+    <section class="tt-result" id="result" hidden>
+      <div class="tt-res-item"><b id="rWpm">0</b><span>wpm</span></div>
+      <div class="tt-res-item"><b id="rAcc">0</b><span>точность</span></div>
+      <div class="tt-res-item"><b id="rErr">0</b><span>ошибки</span></div>
+      <div class="tt-res-item"><b id="rTime">0</b><span>время</span></div>
+    </section>
+
     <div class="tt-text">
       <div class="tt-inner" id="text">
       </div>
@@ -40,14 +47,14 @@
     <div class="tt-bar">
       <button class="tt-btn tt-restart" id="restart">↻</button>
       <div class="tt-group">
-        <button class="tt-btn is-on">слова</button>
-        <button class="tt-btn">цитаты</button>
+        <button class="tt-btn is-on" data-mode="words">слова</button>
+        <button class="tt-btn" data-mode="quotes">цитаты</button>
       </div>
       <div class="tt-group">
-        <button class="tt-btn">10</button>
-        <button class="tt-btn is-on">25</button>
-        <button class="tt-btn">50</button>
-        <button class="tt-btn">100</button>
+        <button class="tt-btn" data-value="10">10</button>
+        <button class="tt-btn is-on" data-value="25">25</button>
+        <button class="tt-btn" data-value="50">50</button>
+        <button class="tt-btn" data-value="100">100</button>
       </div>
     </div>
 
@@ -92,7 +99,7 @@
         <span class="key" data-k=".">.</span>
       </div>
       <div class="kb-row">
-      <span class="key" data-k=" "> </span>
+      <span class="key space" data-k=" "> </span>
       </div>
     </div>
 
@@ -133,6 +140,6 @@
     <p class="footer__note">ООО "Ляляляwinnexкрут" · СПБ, Обычный район, пр. Тест Печати. · w1nnexxxx@gmail.com</p>
 
   </footer>
-  <script src="../JS/test.js"></script>
+  <script src="../js/test.js"></script>
 </body>
 </html>

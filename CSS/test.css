@@ -101,3 +101,48 @@
   font-weight: 600;
   color: #b7b9c2;
 }
+
+.tt-caret{ /* стиль для отображения перед какой буквой */
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 2px;
+  height: 36px;
+  background: #c0c6d1;
+  transition: transform 0.08s ease;
+  animation: blink 1s steps(1) infinite;
+}
+
+.tt-result { 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  margin-top: 0px;
+  padding: 28px 32px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.tt-result[hidden] {
+  display: none;
+}
+
+.tt-res-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tt-res-item b {
+  font-size: 44px;
+  gap: 4px;
+  color: #fff;
+  line-height: 1;
+}
+
+.tt-res-item span {
+  font-size: 14px;
+  color: #8b8b96;
+}
