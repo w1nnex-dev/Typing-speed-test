@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/test.css">
   <link rel="stylesheet" href="../css/lesson.css">
 </head>
 <body class="page-home">
@@ -27,7 +28,39 @@
       </a>
     </nav>
   </header>
-  <main class="content">
+
+  <main class="ls">
+    <h1 class="ls-title">Уроки слепой печати</h1>
+
+    <section id="listView">
+      <div class="ls-card">
+        <div class="ls-crad__info">
+          <h2 class="ls-card__name">А, О и Г - клавиши</h2>
+          <p class="ls-card__text">Первые буквы центрального ряда. Печатайте не глядя на клавиатуру</p>
+        </div>
+        <button class="ls-play" id="openBtn" aria-label="Начать урок">▶</button>
+      </div>
+    </section>
+
+    <section id="lessonView" hidden>
+      <div class="ls-head">
+        <button class="ls-link" id="backBtn">← К урокам</button>
+        <button class="ls-link" id="againBtn">↻ Заново</button>
+      </div>
+
+            <div class="tt-text">
+        <div class="tt-inner" id="text"></div>
+      </div>
+
+      <section class="tt-result" id="result" hidden>
+        <div class="tt-res-item"><b id="rWpm">0</b><span>wpm</span></div>
+        <div class="tt-res-item"><b id="rAcc">0</b><span>точность</span></div>
+        <div class="tt-res-item"><b id="rErr">0</b><span>ошибки</span></div>
+        <div class="tt-res-item"><b id="rTime">0</b><span>время</span></div>
+      </section>
+
+      <div class="tt-kb" id="kb"></div>
+    </section>
 
   </main>
 
@@ -66,5 +99,7 @@
     <p class="footer__note">ООО "Ляляляwinnexкрут" · СПБ, Обычный район, пр. Тест Печати. · w1nnexxxx@gmail.com</p>
 
   </footer>
+
+  <script src="../js/lesson.js"></script>
 </body>
 </html>
