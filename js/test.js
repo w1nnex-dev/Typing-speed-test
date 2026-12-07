@@ -165,10 +165,21 @@ function randomText(n) {
 /* Текст слова или цитаты */
 
 function makeText() {
-    if(mode === "quotes") {
-        return quotes[Math.floor(Math.random() * quotes.length)]
+    if (mode === "quotes") {
+        return randomQuotes(3)
     }
     return randomText(count)
+}
+
+/* случайные цитаты */
+function randomQuotes(n) {
+    const pool = [...quotes]
+    const result = []
+    for (let k = 0; k < n && pool.length; k++) {
+        const idx = Math.floor(Math.random() * pool.length)
+        result.push(pool.splice(idx, 1)[0])
+    }
+    return result.join(" ")
 }
 
 /* перезапуск текста */

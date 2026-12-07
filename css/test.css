@@ -146,3 +146,12 @@
   font-size: 14px;
   color: #8b8b96;
 }
+
+.tt-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.tt-btn:disabled:hover {
+  color: #313131;
+}
