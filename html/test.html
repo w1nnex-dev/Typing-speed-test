@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test - Тест скорости печати</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/test.css">
+
+    <link rel="icon" href="../img/logotype.jpg" type="image/png">
+</head>
+<body class="page-home">
+  <header class="header header--top">
+    <a class="header__logo" href="../index.html">TypingSpeedTest
+     <img src="../img/logo.png" alt="" class="header__icon_logotyp"> 
+    </a>
+    <nav class="header__nav">
+      <a class="nav-button" type="button" href="lesson.html">
+        <span>Уроки</span>
+      </a>
+      <a class="nav-button nav-button--active" type="button" href="test.html">
+        <span>Тест</span>
+      </a>
+    </nav>
+  </header>
+  <main class="tt">
+
+    <h1 class="tt-title">Клавиатурный тренажёр</h1>
+
+    <section class="tt-result" id="result" hidden>
+      <div class="tt-res-item"><b id="rWpm">0</b><span>wpm</span></div>
+      <div class="tt-res-item"><b id="rAcc">0</b><span>точность</span></div>
+      <div class="tt-res-item"><b id="rErr">0</b><span>ошибки</span></div>
+      <div class="tt-res-item"><b id="rTime">0</b><span>время</span></div>
+    </section>
+
+    <div class="tt-text">
+      <div class="tt-inner" id="text">
+      </div>
+    </div>
+
+    <div class="tt-bar">
+      <button class="tt-btn tt-restart" id="restart">↻</button>
+      <div class="tt-group">
+        <button class="tt-btn is-on" data-mode="words">слова</button>
+        <button class="tt-btn" data-mode="quotes">цитаты</button>
+      </div>
+      <div class="tt-group">
+        <button class="tt-btn" data-value="10">10</button>
+        <button class="tt-btn is-on" data-value="25">25</button>
+        <button class="tt-btn" data-value="50">50</button>
+        <button class="tt-btn" data-value="100">100</button>
+      </div>
+    </div>
+
+    <div class="tt-kb">
+      <div class="kb-row">
+        <span class="key" data-k="й">й</span>
+        <span class="key" data-k="ц">ц</span>
+        <span class="key" data-k="у">у</span>
+        <span class="key" data-k="к">к</span>
+        <span class="key" data-k="е">е</span>
+        <span class="key" data-k="н">н</span>
+        <span class="key" data-k="г">г</span>
+        <span class="key" data-k="ш">ш</span>
+        <span class="key" data-k="щ">щ</span>
+        <span class="key" data-k="з">з</span>
+        <span class="key" data-k="х">х</span>
+        <span class="key" data-k="ъ">ъ</span>
+        </div>
+        <div class="kb-row">
+        <span class="key" data-k="ф">ф</span>
+        <span class="key" data-k="ы">ы</span>
+        <span class="key" data-k="в">в</span>
+        <span class="key" data-k="а">а</span>
+        <span class="key" data-k="п">п</span>
+        <span class="key" data-k="р">р</span>
+        <span class="key" data-k="о">о</span>
+        <span class="key" data-k="л">л</span>
+        <span class="key" data-k="д">д</span>
+        <span class="key" data-k="ж">ж</span>
+        <span class="key" data-k="э">э</span>
+        </div>
+        <div class="kb-row">
+        <span class="key" data-k="я">я</span>
+        <span class="key" data-k="ч">ч</span>
+        <span class="key" data-k="с">с</span>
+        <span class="key" data-k="м">м</span>
+        <span class="key" data-k="и">и</span>
+        <span class="key" data-k="т">т</span>
+        <span class="key" data-k="ь">ь</span>
+        <span class="key" data-k="б">б</span>
+        <span class="key" data-k="ю">ю</span>
+        <span class="key" data-k=".">.</span>
+      </div>
+      <div class="kb-row">
+      <span class="key space" data-k=" "> </span>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+    <a href="" class="footer__brand">
+      <img src="../img/logo.png" alt="" class="footer__icon">
+      <span>TypingSpeedTest</span>
+    </a>
+
+    <span class="footer__line"></span>
+
+    <p class="footer__copy">TypingSpeedTest ©</p>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__info">
+       <p class="footer__text_bold">TypingSpeedTest © 2026-2026</p>
+       <p class="footer__text">
+        Typing Speed Test - это больше чем помощник в слепой печати.<br>
+        Один пользователь уже улучшил свои навыки в слепой печати благодаря нам<br>
+        присоединяйтесь и вы!
+       </p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="about/policy.html" class="footer__link">Пользовательское соглашение</a>
+        <a href="about/termsOfUse.html" class="footer__link">Правила пользования</a>
+        <a href="about/cookiePolicy.html" class="footer__link">Политика сбора куки</a>
+      </nav>
+
+    </div>
+
+    <span class="footer__line footer__line_bottom"></span>
+
+    <p class="footer__note">ООО "Ляляляwinnexкрут" · СПБ, Обычный район, пр. Тест Печати. · w1nnexxxx@gmail.com</p>
+
+  </footer>
+  <script src="../js/test.js"></script>
+</body>
+</html>

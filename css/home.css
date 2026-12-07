@@ -1,0 +1,57 @@
+/* Начало стилей контента на страничке (блоки) */
+.content {
+  width: 90%;
+  max-width: var(--page-width);
+  margin: 20px auto 0;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.block {
+  padding: 24px 32px;
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+}
+
+.block__title {
+  margin-bottom: 12px;
+  font-size: 20px;
+  color: #fdfdfdf8;
+}
+
+.block__text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #c4c7d0;
+}
+/* Конец стилей контента на страничке */
+
+/* Начало стилей главного визуального блока */
+.hero {
+  width: 90%;
+  max-width: var(--page-width);
+  margin: 60px auto 40px;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: clamp(32px, 4.5vw, 56px);
+  line-height: 1.2;
+  color: #fff;
+  font-family: "Geologica", sans-serif;
+  font-weight: 700;
+}
+
+.hero__subtitle {
+  max-width: none;
+  margin-top: 16px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #a0a0a0;
+}
+.hero__accent {
+  color:rgb(189, 3, 3)
+}
+/* Конец стилей главного визуального блока */
